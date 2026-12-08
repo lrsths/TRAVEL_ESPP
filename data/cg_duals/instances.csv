@@ -1,0 +1,6 @@
+idx,gen_seed,depot_pos,cust_pos,demand_type,route_size,layout,vrp,capacity,coord_hash
+0,21000000,1,3,7,4,RC,data/cg_duals/vrp/XML1000_1374_00.vrp,187,29db2288a2b3d0b6df95d99d41aa87bcc4c7d2c3
+1,21000001,2,1,4,3,R,data/cg_duals/vrp/XML1000_2143_01.vrp,422,af61b669082a0d9a8a051729daef4e478a0e75fb
+2,21000002,2,3,3,4,RC,data/cg_duals/vrp/XML1000_2334_02.vrp,107,807d0af4d60ec7172b290c72429638c6c39a11b6
+3,21000003,3,3,2,1,RC,data/cg_duals/vrp/XML1000_3321_03.vrp,18,3f57b09c6b8d479b65c44e7033930b51667fce24
+4,21000004,3,2,7,6,C,data/cg_duals/vrp/XML1000_3276_04.vrp,352,1f8dd171af87bec870bcf8bf9fa65b9a5b7afb03
